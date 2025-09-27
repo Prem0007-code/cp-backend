@@ -1,4 +1,21 @@
-node_modules/
+# Node dependencies
+/node_modules
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
 .env
-.next/
-build/
+
+# Build folders
+/.next
+/build
+/out
+
+# Misc
+.DS_Store
+*.pem
+.vercel
+*.tsbuildinfo
